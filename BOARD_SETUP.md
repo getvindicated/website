@@ -1,8 +1,8 @@
 # Setting up the board hubs
 
 Each chapter has its own board hub: UC Berkeley at `/board`, UCLA at
-`/board/ucla`, UC Santa Cruz at `/board/ucsc` and UC Davis at
-`/board/ucdavis`. They run the same code and
+`/board/ucla`, UC Santa Cruz at `/board/ucsc`, UC Davis at
+`/board/ucdavis` and San José State at `/board/sjsu`. They run the same code and
 share one database, where every row belongs to a chapter. No hub is linked
 from the site, and they tell search engines not to index them. To see
 anything, people need their chapter's password; one chapter's password never
@@ -87,6 +87,22 @@ Change them (or close applications) on the Davis hub's **Applications**
 tab. New Davis applications are emailed to Rana; change that in
 `lib/board/chapter-server.ts` once Davis has a lead. Davis emails come from
 `BOARD_INVITE_FROM` under the name "VINdicated at UC Davis".
+
+Use passwords that differ from the other chapters'.
+
+### San José State (`/board/sjsu`)
+
+| Railway variable            | Who gets it                     | What it unlocks                  |
+| --------------------------- | ------------------------------- | -------------------------------- |
+| `BOARD_SJSU_PASSWORD`       | everyone on the SJSU board      | view everything, submit tasks    |
+| `BOARD_SJSU_ADMIN_PASSWORD` | Rana (until SJSU has a lead)    | edit everything on the SJSU hub  |
+
+San José State is a new chapter set up like UC Davis: its hub starts with
+no members, and the first time the site runs with it, SJSU applications open
+on `/apply` with the positions Software & Data, Research and Outreach and no
+deadline. That happens once, never over settings an admin already saved, and
+doesn't change any other chapter. New SJSU applications are emailed to Rana;
+change that in `lib/board/chapter-server.ts` once SJSU has a lead.
 
 Use passwords that differ from the other chapters'.
 

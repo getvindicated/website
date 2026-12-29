@@ -195,7 +195,7 @@
     },
     "chapters": {
       "title": "캠퍼스에서 만나요.",
-      "body": "UCLA, UC Berkeley, UC Santa Cruz에 지부가 있어요. 내 학교 지부를 찾아서 모임에 와 보세요.",
+      "body": "UCLA, UC Berkeley, UC Santa Cruz, UC Davis, San José State에 지부가 있어요. 내 학교 지부를 찾아서 모임에 와 보세요.",
       "items": [
         {
           "tag": "UCLA",
@@ -217,6 +217,20 @@
           "body": "소비자 보호의 기술적인 부분을 맡아, 자동차 판매에서 알고리즘과 AI가 만드는 차별과 편향을 연구해요.",
           "cta": "UCSC 지부 가입",
           "alt": "레드우드 나무로 둘러싸인 UC Santa Cruz의 Quarry 원형극장"
+        },
+        {
+          "tag": "UC Davis",
+          "title": "Arboretum으로 오세요",
+          "body": "가장 새로 생긴 UC 지부예요. 지금 첫 임원진을 꾸리고 있어요.",
+          "cta": "UC Davis 지부 가입",
+          "alt": "봄날의 UC Davis Arboretum, 노란 들꽃 사이로 시냇물이 굽이쳐 흘러요"
+        },
+        {
+          "tag": "San José State",
+          "title": "Tower Hall로 오세요",
+          "body": "UC가 아닌 학교에 생긴 첫 지부예요. 지금 첫 임원진을 꾸리고 있어요.",
+          "cta": "SJSU 지부 가입",
+          "alt": "야자수와 푸른 잔디밭이 있는 San José State University의 Tower Hall"
         }
       ]
     },
@@ -457,8 +471,8 @@
     },
     "zoom": {
       "label": "VINdicated 지부 사진",
-      "titleLine1": "UCLA, UC Berkeley,",
-      "titleLine2": "그리고 UC Santa Cruz.",
+      "titleLine1": "UCLA, UC Berkeley, UC Santa Cruz,",
+      "titleLine2": "UC Davis, 그리고 San José State.",
       "body": "아무도 준비 없이 딜러 매장에 들어가지 않도록 애쓰는 학생들이에요.",
       "pause": "슬라이드쇼 멈추기",
       "play": "슬라이드쇼 재생",
@@ -477,7 +491,7 @@
     },
     "photos": {
       "title": "우리 지부",
-      "body": "UCLA, UC Berkeley, UC Santa Cruz에서 부스를 열고, 가르치고, 자동차 구매를 연구하는 학생들이에요.",
+      "body": "UCLA, UC Berkeley, UC Santa Cruz, UC Davis, San José State에서 부스를 열고, 가르치고, 자동차 구매를 연구하는 학생들이에요.",
       "items": [
         {
           "alt": "VINdicated 배너 옆에서 UC Berkeley 캠퍼스 부스를 운영하는 VINdicated 자원봉사자들"
@@ -1793,6 +1807,20 @@
           "school": "캘리포니아 대학교 산타크루즈(UC Santa Cruz)",
           "focus": "자동차 판매에서 알고리즘 차별과 AI 편향에 집중해요.",
           "leads": "Ashwin Vinod, 회장 · Gundeep Sambee, 내부 부회장"
+        },
+        {
+          "tag": "UC Davis",
+          "name": "UC Davis 지부",
+          "school": "캘리포니아 대학교 데이비스(UC Davis)",
+          "focus": "새 지부로, 첫 임원진을 꾸리고 있어요.",
+          "leads": "Ryan Lei, 회장"
+        },
+        {
+          "tag": "San José State",
+          "name": "San José State 지부",
+          "school": "산호세 주립대학교(San José State)",
+          "focus": "새 지부로, 첫 임원진을 꾸리고 있어요.",
+          "leads": ""
         }
       ]
     },
@@ -2530,6 +2558,8 @@
         "berkeley": "UC Berkeley",
         "ucla": "UCLA",
         "ucsc": "UC Santa Cruz",
+        "ucdavis": "UC Davis",
+        "sjsu": "San José State",
         "other": "다른 학교",
         "none": "학생 아님"
       },
@@ -2597,7 +2627,8 @@
       "berkeley": "UC Berkeley",
       "ucla": "UCLA",
       "ucsc": "UC Santa Cruz",
-      "ucdavis": "UC Davis"
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "status": {
       "open": "모집 중",

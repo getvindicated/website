@@ -1767,3 +1767,38 @@
     width: 100%;
   }
 }
+
+/* ---------- Home campus cards: five of them ---------- */
+/* Desktop: three on top and two centered below, all the same width (each
+   card spans two of six columns). Phones keep the swipe row. */
+@media (min-width: 721px) {
+  .rd .campus-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .rd .campus-grid > .campus {
+    grid-column: span 2;
+  }
+  .rd .campus-grid > .campus:nth-child(4):nth-last-child(2) {
+    grid-column: 2 / span 2;
+  }
+  .rd .campus-grid > .campus:nth-child(5):last-child {
+    grid-column: 4 / span 2;
+  }
+}
+
+/* Get Involved's "Our chapters": the same 3 + 2 layout as the home cards
+   (one column at 960px and below, as before). */
+@media (min-width: 961px) {
+  .rd .chapters {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .rd .chapters > .chapter {
+    grid-column: span 2;
+  }
+  .rd .chapters > .chapter:nth-child(4):nth-last-child(2) {
+    grid-column: 2 / span 2;
+  }
+  .rd .chapters > .chapter:nth-child(5):last-child {
+    grid-column: 4 / span 2;
+  }
+}

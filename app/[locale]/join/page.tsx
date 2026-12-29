@@ -52,9 +52,12 @@ export default async function JoinPage({
                 <h3>{c.name}</h3>
                 <div className="u">{c.school}</div>
                 <p className="d">{c.focus}</p>
-                <div className="leads">
-                  <strong>{d.chapters.leadsLabel}</strong> {c.leads}
-                </div>
+                {/* New chapters have no leads yet: no "Leads:" line. */}
+                {c.leads.trim() && (
+                  <div className="leads">
+                    <strong>{d.chapters.leadsLabel}</strong> {c.leads}
+                  </div>
+                )}
               </div>
             ))}
           </div>

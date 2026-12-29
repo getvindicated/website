@@ -195,7 +195,7 @@
     },
     "chapters": {
       "title": "توی دانشگاه پیدامون کنید.",
-      "body": "توی UCLA، UC Berkeley و UC Santa Cruz شاخه داریم. شاخه‌ی دانشگاه خودتون رو پیدا کنید و بیاید یکی از جلسه‌ها.",
+      "body": "توی UCLA، UC Berkeley، UC Santa Cruz، UC Davis و San José State شاخه داریم. شاخه‌ی دانشگاه خودتون رو پیدا کنید و بیاید یکی از جلسه‌ها.",
       "items": [
         {
           "tag": "UCLA",
@@ -217,6 +217,20 @@
           "body": "روی جنبه‌ی فنی حمایت از مصرف‌کننده کار می‌کنه و تبعیض الگوریتم‌ها و سوگیری هوش مصنوعی در فروش ماشین رو بررسی می‌کنه.",
           "cta": "عضو UCSC بشید",
           "alt": "آمفی‌تئاتر Quarry در UC Santa Cruz، وسط درخت‌های ردوود"
+        },
+        {
+          "tag": "UC Davis",
+          "title": "بیاید Arboretum",
+          "body": "جدیدترین شاخه‌ی ما در UCها. داره اولین هیئت‌مدیره‌اش رو تشکیل می‌ده.",
+          "cta": "عضو UC Davis بشید",
+          "alt": "باغ Arboretum دانشگاه UC Davis در بهار، با نهری که از میان گل‌های وحشی زرد می‌گذره"
+        },
+        {
+          "tag": "San José State",
+          "title": "بیاید Tower Hall",
+          "body": "اولین شاخه‌ی ما بیرون از UCها. داره اولین هیئت‌مدیره‌اش رو تشکیل می‌ده.",
+          "cta": "عضو SJSU بشید",
+          "alt": "ساختمان Tower Hall در San José State University، با درخت‌های نخل و چمن سبز"
         }
       ]
     },
@@ -457,8 +471,8 @@
     },
     "zoom": {
       "label": "عکس‌های شاخه‌های VINdicated",
-      "titleLine1": "UCLA، UC Berkeley",
-      "titleLine2": "و UC Santa Cruz.",
+      "titleLine1": "UCLA، UC Berkeley، UC Santa Cruz،",
+      "titleLine2": "UC Davis و San José State.",
       "body": "دانشجوهایی که نمی‌ذارن کسی بی‌خبر پا توی دیلر بذاره.",
       "pause": "توقف نمایش عکس‌ها",
       "play": "پخش نمایش عکس‌ها",
@@ -477,7 +491,7 @@
     },
     "photos": {
       "title": "شاخه‌های ما",
-      "body": "دانشجوهای UCLA، UC Berkeley و UC Santa Cruz که غرفه می‌زنن، آموزش می‌دن و درباره‌ی خرید ماشین پژوهش می‌کنن.",
+      "body": "دانشجوهای UCLA، UC Berkeley، UC Santa Cruz، UC Davis و San José State که غرفه می‌زنن، آموزش می‌دن و درباره‌ی خرید ماشین پژوهش می‌کنن.",
       "items": [
         {
           "alt": "داوطلب‌های VINdicated کنار بنر VINdicated در غرفه‌ای در دانشگاه UC Berkeley"
@@ -1793,6 +1807,20 @@
           "school": "دانشگاه کالیفرنیا، سانتا کروز",
           "focus": "روی تبعیض الگوریتمی و سوگیری هوش مصنوعی در فروش ماشین تمرکز داره.",
           "leads": "Ashwin Vinod، رئیس · Gundeep Sambee، معاون داخلی"
+        },
+        {
+          "tag": "UC Davis",
+          "name": "شاخه‌ی UC Davis",
+          "school": "دانشگاه کالیفرنیا، دیویس",
+          "focus": "شاخه‌ی تازه، در حال تشکیل اولین هیئت‌مدیره.",
+          "leads": "Ryan Lei، رئیس"
+        },
+        {
+          "tag": "San José State",
+          "name": "شاخه‌ی San José State",
+          "school": "دانشگاه ایالتی سن خوزه",
+          "focus": "شاخه‌ی تازه، در حال تشکیل اولین هیئت‌مدیره.",
+          "leads": ""
         }
       ]
     },
@@ -2530,6 +2558,8 @@
         "berkeley": "UC Berkeley",
         "ucla": "UCLA",
         "ucsc": "UC Santa Cruz",
+        "ucdavis": "UC Davis",
+        "sjsu": "San José State",
         "other": "دانشگاه دیگه",
         "none": "دانشجو نیستم"
       },
@@ -2597,7 +2627,8 @@
       "berkeley": "UC Berkeley",
       "ucla": "UCLA",
       "ucsc": "UC Santa Cruz",
-      "ucdavis": "UC Davis"
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "status": {
       "open": "باز",

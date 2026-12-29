@@ -72,13 +72,32 @@ const member = hub(await login("berkeley", env("BOARD_PASSWORD")), "berkeley");
 const uclaAdmin = hub(await login("ucla", env("BOARD_UCLA_ADMIN_PASSWORD")), "ucla");
 
 console.log("UC Davis starts open");
-// The first page load sets up the database, which opens UC Davis once with
-// starter positions. Close it again so every chapter is closed below.
+// The first page load sets up the database, which opens UC Davis and SJSU
+// once with starter positions. Close them again so every chapter is closed
+// below.
 let html = await page("/en/apply");
 const [davis] = await sql`SELECT value FROM board_settings WHERE chapter = 'ucdavis' AND key = 'applications'`;
 ok(davis?.value.open === true && davis.value.positions.join(",") === "Software & Data,Research,Outreach", "UC Davis applications start open with the starter positions");
 ok(/UC Davis/.test(html) && html.includes("ba-why"), "/apply offers UC Davis");
-await sql`UPDATE board_settings SET value = jsonb_set(value, '{open}', 'false') WHERE chapter = 'ucdavis' AND key = 'applications'`;
+
+console.log("SJSU starts open");
+// SJSU is opened the same way, once, and only SJSU: UC Davis is untouched.
+const [sjsu] = await sql`SELECT value FROM board_settings WHERE chapter = 'sjsu' AND key = 'applications'`;
+ok(sjsu?.value.open === true && sjsu.value.deadline === null && sjsu.value.positions.join(",") === "Software & Data,Research,Outreach", "SJSU applications start open, no deadline, the team positions");
+ok(/San José State/.test(html), "/apply offers San José State");
+const [davisAfter] = await sql`SELECT value FROM board_settings WHERE chapter = 'ucdavis' AND key = 'applications'`;
+ok(JSON.stringify(davisAfter.value) === JSON.stringify(davis.value), "Opening SJSU leaves UC Davis's settings as they were");
+const sjsuMails = outbox().length;
+const sj = await apply({ chapter: "sjsu", positions: ["Research"], email: "spartan@example.com", name: "Sam Spartan" });
+ok(sj.status === 201, `An application to SJSU is accepted (${sj.status} ${sj.j?.error ?? ""})`);
+const sjNotice = outbox().slice(sjsuMails).map(eml).find((m) => /^To: .*ranadarwich05@gmail\.com/m.test(m.replace(/\r\n[ \t]+/g, " ")));
+ok(!!sjNotice && /SJSU|San José State/.test(sjNotice), "Rana gets the SJSU application notice");
+const [sjRow] = await sql`SELECT chapter FROM board_applications WHERE email = 'spartan@example.com'`;
+ok(sjRow?.chapter === "sjsu", "It's saved under sjsu");
+await sql`DELETE FROM board_applications WHERE email = 'spartan@example.com'`;
+await sql`UPDATE board_settings SET value = jsonb_set(value, '{open}', 'false') WHERE chapter IN ('ucdavis', 'sjsu') AND key = 'applications'`;
+const [davisClosed] = await sql`SELECT value FROM board_settings WHERE chapter = 'ucdavis' AND key = 'applications'`;
+ok(davisClosed.value.open === false, "Closing applications is per chapter (UC Davis and SJSU closed for the checks below)");
 
 console.log("Closed chapter");
 html = await page("/en/apply");

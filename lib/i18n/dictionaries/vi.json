@@ -195,7 +195,7 @@
     },
     "chapters": {
       "title": "Tìm chúng tôi ở trường.",
-      "body": "Chúng tôi có nhóm ở UCLA, UC Berkeley và UC Santa Cruz. Tìm nhóm ở trường bạn và ghé một buổi họp nhé.",
+      "body": "Chúng tôi có nhóm ở UCLA, UC Berkeley, UC Santa Cruz, UC Davis và San José State. Tìm nhóm ở trường bạn và ghé một buổi họp nhé.",
       "items": [
         {
           "tag": "UCLA",
@@ -217,6 +217,20 @@
           "body": "Lo phần kỹ thuật của việc bảo vệ người tiêu dùng, nghiên cứu sự phân biệt đối xử của thuật toán và AI khi bán xe.",
           "cta": "Tham gia UCSC",
           "alt": "Sân khấu ngoài trời Quarry Amphitheater ở UC Santa Cruz, xung quanh là cây gỗ đỏ redwood"
+        },
+        {
+          "tag": "UC Davis",
+          "title": "Đến Arboretum",
+          "body": "Nhóm mới nhất của chúng tôi trong hệ thống UC. Đang lập ban điều hành đầu tiên.",
+          "cta": "Tham gia UC Davis",
+          "alt": "Khu vườn Arboretum của UC Davis vào mùa xuân, với con suối uốn quanh những bông hoa dại màu vàng"
+        },
+        {
+          "tag": "San José State",
+          "title": "Đến Tower Hall",
+          "body": "Nhóm đầu tiên của chúng tôi ngoài hệ thống UC. Đang lập ban điều hành đầu tiên.",
+          "cta": "Tham gia SJSU",
+          "alt": "Tòa Tower Hall ở San José State University, với hàng cọ và bãi cỏ xanh"
         }
       ]
     },
@@ -457,8 +471,8 @@
     },
     "zoom": {
       "label": "Hình ảnh các nhóm VINdicated",
-      "titleLine1": "UCLA, UC Berkeley,",
-      "titleLine2": "và UC Santa Cruz.",
+      "titleLine1": "UCLA, UC Berkeley, UC Santa Cruz,",
+      "titleLine2": "UC Davis và San José State.",
       "body": "Những sinh viên lo sao cho không ai bước vào dealer mà không có chuẩn bị.",
       "pause": "Tạm dừng trình chiếu",
       "play": "Phát trình chiếu",
@@ -477,7 +491,7 @@
     },
     "photos": {
       "title": "Các nhóm của chúng tôi",
-      "body": "Sinh viên ở UCLA, UC Berkeley và UC Santa Cruz đặt bàn thông tin, chỉ dạy và nghiên cứu về chuyện mua xe.",
+      "body": "Sinh viên ở UCLA, UC Berkeley, UC Santa Cruz, UC Davis và San José State đặt bàn thông tin, chỉ dạy và nghiên cứu về chuyện mua xe.",
       "items": [
         {
           "alt": "Tình nguyện viên VINdicated đặt bàn thông tin trong khuôn viên UC Berkeley, bên cạnh băng rôn VINdicated"
@@ -1793,6 +1807,20 @@
           "school": "Đại học California, Santa Cruz",
           "focus": "Tập trung vào sự phân biệt đối xử của thuật toán và thiên kiến của AI khi bán xe.",
           "leads": "Ashwin Vinod, Chủ tịch · Gundeep Sambee, Phó chủ tịch nội vụ"
+        },
+        {
+          "tag": "UC Davis",
+          "name": "Nhóm UC Davis",
+          "school": "Đại học California, Davis",
+          "focus": "Nhóm mới, đang lập ban điều hành đầu tiên.",
+          "leads": "Ryan Lei, Chủ tịch"
+        },
+        {
+          "tag": "San José State",
+          "name": "Nhóm San José State",
+          "school": "Đại học Bang San José",
+          "focus": "Nhóm mới, đang lập ban điều hành đầu tiên.",
+          "leads": ""
         }
       ]
     },
@@ -2530,6 +2558,8 @@
         "berkeley": "UC Berkeley",
         "ucla": "UCLA",
         "ucsc": "UC Santa Cruz",
+        "ucdavis": "UC Davis",
+        "sjsu": "San José State",
         "other": "Trường khác",
         "none": "Không phải sinh viên"
       },
@@ -2597,7 +2627,8 @@
       "berkeley": "UC Berkeley",
       "ucla": "UCLA",
       "ucsc": "UC Santa Cruz",
-      "ucdavis": "UC Davis"
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "status": {
       "open": "Đang mở",

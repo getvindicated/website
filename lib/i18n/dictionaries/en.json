@@ -195,7 +195,7 @@
     },
     "chapters": {
       "title": "Find us on campus.",
-      "body": "We have chapters at UCLA, UC Berkeley, and UC Santa Cruz. Find yours and come to a meeting.",
+      "body": "We have chapters at UCLA, UC Berkeley, UC Santa Cruz, UC Davis, and San José State. Find yours and come to a meeting.",
       "items": [
         {
           "tag": "UCLA",
@@ -217,6 +217,20 @@
           "body": "Works on the technical side of consumer protection, studying algorithmic discrimination and AI bias in car sales.",
           "cta": "Join UCSC",
           "alt": "The Quarry Amphitheater at UC Santa Cruz, surrounded by redwoods"
+        },
+        {
+          "tag": "UC Davis",
+          "title": "Go to the Arboretum",
+          "body": "Our newest UC chapter. Building its first board now.",
+          "cta": "Join UC Davis",
+          "alt": "The UC Davis Arboretum in spring, with a creek winding through yellow wildflowers"
+        },
+        {
+          "tag": "San José State",
+          "title": "Go to Tower Hall",
+          "body": "Our first chapter outside the UCs. Building its first board now.",
+          "cta": "Join SJSU",
+          "alt": "Tower Hall at San José State University, with palm trees and a green lawn"
         }
       ]
     },
@@ -457,8 +471,8 @@
     },
     "zoom": {
       "label": "Photos of VINdicated chapters",
-      "titleLine1": "UCLA, UC Berkeley,",
-      "titleLine2": "and UC Santa Cruz.",
+      "titleLine1": "UCLA, UC Berkeley, UC Santa Cruz,",
+      "titleLine2": "UC Davis, and San José State.",
       "body": "Students making sure nobody walks onto a lot unprepared.",
       "pause": "Pause slideshow",
       "play": "Play slideshow",
@@ -477,7 +491,7 @@
     },
     "photos": {
       "title": "Our chapters",
-      "body": "Students at UCLA, UC Berkeley, and UC Santa Cruz who table, teach, and run research on car buying.",
+      "body": "Students at UCLA, UC Berkeley, UC Santa Cruz, UC Davis, and San José State who table, teach, and run research on car buying.",
       "items": [
         {
           "alt": "VINdicated volunteers tabling on the UC Berkeley campus beside a VINdicated banner"
@@ -1793,6 +1807,20 @@
           "school": "University of California, Santa Cruz",
           "focus": "Focused on algorithmic discrimination and AI bias in car sales.",
           "leads": "Ashwin Vinod, President · Gundeep Sambee, Internal Vice President"
+        },
+        {
+          "tag": "UC Davis",
+          "name": "UC Davis Chapter",
+          "school": "University of California, Davis",
+          "focus": "New chapter, building its first board.",
+          "leads": "Ryan Lei, President"
+        },
+        {
+          "tag": "San José State",
+          "name": "San José State Chapter",
+          "school": "San José State University",
+          "focus": "New chapter, building its first board.",
+          "leads": ""
         }
       ]
     },
@@ -2530,6 +2558,8 @@
         "berkeley": "UC Berkeley",
         "ucla": "UCLA",
         "ucsc": "UC Santa Cruz",
+        "ucdavis": "UC Davis",
+        "sjsu": "San José State",
         "other": "Another school",
         "none": "Not a student"
       },
@@ -2597,7 +2627,8 @@
       "berkeley": "UC Berkeley",
       "ucla": "UCLA",
       "ucsc": "UC Santa Cruz",
-      "ucdavis": "UC Davis"
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "status": {
       "open": "Open",

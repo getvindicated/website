@@ -3,12 +3,13 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import type { JoinPageDict } from "@/lib/i18n/dictionary";
 import { submitVolunteerApplication } from "@/app/actions/submitVolunteer";
+import { VOLUNTEER_CHAPTERS } from "@/lib/volunteer-chapters";
 
 type Dict = JoinPageDict;
 type Status = "idle" | "submitting" | "success" | "error";
 
-// Values must match CHAPTER_RECIPIENTS in app/actions/submitVolunteer.ts.
-const CHAPTER_VALUES = ["ucla", "ucberkeley", "ucsc"] as const;
+// Shared with CHAPTER_RECIPIENTS in app/actions/submitVolunteer.ts.
+const CHAPTER_VALUES = VOLUNTEER_CHAPTERS;
 const ROLE_VALUES = [
   "research-analyst",
   "data-engineer",
@@ -24,6 +25,9 @@ const CHAPTER_ALIASES: Record<string, string> = {
   berkeley: "ucberkeley",
   ucberkeley: "ucberkeley",
   ucsc: "ucsc",
+  ucdavis: "ucdavis",
+  davis: "ucdavis",
+  sjsu: "sjsu",
 };
 const ROLE_ALIASES: Record<string, string> = {
   research: "research-analyst",

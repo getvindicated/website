@@ -195,7 +195,7 @@
     },
     "chapters": {
       "title": "Գտեք մեզ համալսարանում։",
-      "body": "Մենք մասնաճյուղեր ունենք UCLA-ում, UC Berkeley-ում և UC Santa Cruz-ում։ Գտեք ձերը և եկեք հանդիպման։",
+      "body": "Մենք մասնաճյուղեր ունենք UCLA-ում, UC Berkeley-ում, UC Santa Cruz-ում, UC Davis-ում և San José State-ում։ Գտեք ձերը և եկեք հանդիպման։",
       "items": [
         {
           "tag": "UCLA",
@@ -217,6 +217,20 @@
           "body": "Զբաղվում է գնորդների պաշտպանության տեխնիկական կողմով և ուսումնասիրում ալգորիթմների ու արհեստական բանականության խտրականությունը մեքենաների վաճառքում։",
           "cta": "Միանալ UCSC-ին",
           "alt": "Quarry ամֆիթատրոնը UC Santa Cruz-ում՝ կարմրափայտ ծառերի մեջ"
+        },
+        {
+          "tag": "UC Davis",
+          "title": "Եկեք Arboretum",
+          "body": "Մեր ամենանոր UC մասնաճյուղը։ Հիմա կազմում է իր առաջին խորհուրդը։",
+          "cta": "Միանալ UC Davis-ին",
+          "alt": "UC Davis-ի Arboretum-ը գարնանը՝ դեղին վայրի ծաղիկների միջով ոլորվող առվակով"
+        },
+        {
+          "tag": "San José State",
+          "title": "Եկեք Tower Hall",
+          "body": "Մեր առաջին մասնաճյուղը UC-ներից դուրս։ Հիմա կազմում է իր առաջին խորհուրդը։",
+          "cta": "Միանալ SJSU-ին",
+          "alt": "Tower Hall-ը San José State University-ում՝ արմավենիներով և կանաչ սիզամարգով"
         }
       ]
     },
@@ -457,8 +471,8 @@
     },
     "zoom": {
       "label": "VINdicated-ի մասնաճյուղերի լուսանկարներ",
-      "titleLine1": "UCLA, UC Berkeley",
-      "titleLine2": "և UC Santa Cruz։",
+      "titleLine1": "UCLA, UC Berkeley, UC Santa Cruz,",
+      "titleLine2": "UC Davis և San José State։",
       "body": "Ուսանողներ, որոնք հոգ են տանում, որ ոչ ոք անպատրաստ չմտնի դիլերի մոտ։",
       "pause": "Դադարեցնել սլայդշոուն",
       "play": "Միացնել սլայդշոուն",
@@ -477,7 +491,7 @@
     },
     "photos": {
       "title": "Մեր մասնաճյուղերը",
-      "body": "UCLA-ի, UC Berkeley-ի և UC Santa Cruz-ի ուսանողներ, որոնք տաղավարներ են բացում, սովորեցնում և հետազոտում մեքենա գնելու մասին։",
+      "body": "UCLA-ի, UC Berkeley-ի, UC Santa Cruz-ի, UC Davis-ի և San José State-ի ուսանողներ, որոնք տաղավարներ են բացում, սովորեցնում և հետազոտում մեքենա գնելու մասին։",
       "items": [
         {
           "alt": "VINdicated-ի կամավորները տաղավար են բացել UC Berkeley-ի տարածքում՝ VINdicated-ի պաստառի կողքին"
@@ -1793,6 +1807,20 @@
           "school": "Կալիֆոռնիայի համալսարան, Սանտա Կրուզ",
           "focus": "Կենտրոնացած է մեքենաների վաճառքում ալգորիթմական խտրականության և արհեստական բանականության կողմնակալության վրա։",
           "leads": "Ashwin Vinod, նախագահ · Gundeep Sambee, ներքին գործերով փոխնախագահ"
+        },
+        {
+          "tag": "UC Davis",
+          "name": "UC Davis մասնաճյուղ",
+          "school": "Կալիֆոռնիայի համալսարան, Դեյվիս",
+          "focus": "Նոր մասնաճյուղ, կազմում է իր առաջին խորհուրդը։",
+          "leads": "Ryan Lei, նախագահ"
+        },
+        {
+          "tag": "San José State",
+          "name": "San José State մասնաճյուղ",
+          "school": "Սան Խոսեի պետական համալսարան",
+          "focus": "Նոր մասնաճյուղ, կազմում է իր առաջին խորհուրդը։",
+          "leads": ""
         }
       ]
     },
@@ -2530,6 +2558,8 @@
         "berkeley": "UC Berkeley",
         "ucla": "UCLA",
         "ucsc": "UC Santa Cruz",
+        "ucdavis": "UC Davis",
+        "sjsu": "San José State",
         "other": "Այլ համալսարան",
         "none": "Ուսանող չեմ"
       },
@@ -2597,7 +2627,8 @@
       "berkeley": "UC Berkeley",
       "ucla": "UCLA",
       "ucsc": "UC Santa Cruz",
-      "ucdavis": "UC Davis"
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "status": {
       "open": "Բաց է",

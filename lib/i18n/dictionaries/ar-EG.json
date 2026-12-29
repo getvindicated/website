@@ -195,7 +195,7 @@
     },
     "chapters": {
       "title": "تلاقينا في الجامعة.",
-      "body": "عندنا فروع في UCLA وUC Berkeley وUC Santa Cruz. دوّر على فرعك وتعالى اجتماع.",
+      "body": "عندنا فروع في UCLA وUC Berkeley وUC Santa Cruz وUC Davis وSan José State. دوّر على فرعك وتعالى اجتماع.",
       "items": [
         {
           "tag": "UCLA",
@@ -217,6 +217,20 @@
           "body": "بيشتغل على الجانب التقني من حماية المستهلك، وبيدرس التمييز اللي بتعمله الخوارزميات والذكاء الاصطناعي في بيع العربيات.",
           "cta": "انضم لـ UCSC",
           "alt": "مسرح Quarry المكشوف في UC Santa Cruz، وحواليه شجر الريدوود"
+        },
+        {
+          "tag": "UC Davis",
+          "title": "تعالى الـ Arboretum",
+          "body": "أحدث فرع لينا في جامعات UC. بيكوّن أول مجلس إدارة ليه دلوقتي.",
+          "cta": "انضم لـ UC Davis",
+          "alt": "حديقة Arboretum في UC Davis في الربيع، وفيها جدول ميه بيلف وسط ورد بري أصفر"
+        },
+        {
+          "tag": "San José State",
+          "title": "تعالى Tower Hall",
+          "body": "أول فرع لينا برّه جامعات UC. بيكوّن أول مجلس إدارة ليه دلوقتي.",
+          "cta": "انضم لـ SJSU",
+          "alt": "مبنى Tower Hall في San José State University، وحواليه نخل ونجيلة خضرا"
         }
       ]
     },
@@ -457,8 +471,8 @@
     },
     "zoom": {
       "label": "صور فروع VINdicated",
-      "titleLine1": "UCLA وUC Berkeley",
-      "titleLine2": "وUC Santa Cruz.",
+      "titleLine1": "UCLA وUC Berkeley وUC Santa Cruz",
+      "titleLine2": "وUC Davis وSan José State.",
       "body": "طلبة بيتأكدوا إن محدش يدخل معرض العربيات من غير ما يكون مستعد.",
       "pause": "وقّف عرض الصور",
       "play": "شغّل عرض الصور",
@@ -477,7 +491,7 @@
     },
     "photos": {
       "title": "فروعنا",
-      "body": "طلبة في UCLA وUC Berkeley وUC Santa Cruz بيعملوا ترابيزات توعية، وبيعلّموا، وبيعملوا أبحاث عن شرا العربيات.",
+      "body": "طلبة في UCLA وUC Berkeley وUC Santa Cruz وUC Davis وSan José State بيعملوا ترابيزات توعية، وبيعلّموا، وبيعملوا أبحاث عن شرا العربيات.",
       "items": [
         {
           "alt": "متطوعين VINdicated عاملين ترابيزة في حرم UC Berkeley جنب بانر VINdicated"
@@ -1793,6 +1807,20 @@
           "school": "جامعة كاليفورنيا، سانتا كروز",
           "focus": "مركّز على تمييز الخوارزميات وانحياز الذكاء الاصطناعي في بيع العربيات.",
           "leads": "Ashwin Vinod، رئيس · Gundeep Sambee، نايبة الرئيس للشؤون الداخلية"
+        },
+        {
+          "tag": "UC Davis",
+          "name": "فرع UC Davis",
+          "school": "جامعة كاليفورنيا، ديفيس",
+          "focus": "فرع جديد، بيكوّن أول مجلس إدارة ليه.",
+          "leads": "Ryan Lei، رئيس"
+        },
+        {
+          "tag": "San José State",
+          "name": "فرع San José State",
+          "school": "جامعة ولاية سان خوسيه",
+          "focus": "فرع جديد، بيكوّن أول مجلس إدارة ليه.",
+          "leads": ""
         }
       ]
     },
@@ -2530,6 +2558,8 @@
         "berkeley": "UC Berkeley",
         "ucla": "UCLA",
         "ucsc": "UC Santa Cruz",
+        "ucdavis": "UC Davis",
+        "sjsu": "San José State",
         "other": "جامعة تانية",
         "none": "مش طالب"
       },
@@ -2597,7 +2627,8 @@
       "berkeley": "UC Berkeley",
       "ucla": "UCLA",
       "ucsc": "UC Santa Cruz",
-      "ucdavis": "UC Davis"
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "status": {
       "open": "مفتوح",
