@@ -55,8 +55,8 @@ const CAMPUSES: Campus[] = [
     height: 720,
     sizes: "(max-width: 720px) 78vw, 380px",
     apply: true,
-    // The creek and the wildflowers along it.
-    position: "50% 70%",
+    // The creek winding through the middle, wildflowers on both banks.
+    position: "55% 50%",
   },
   {
     chapter: "sjsu",
@@ -66,8 +66,8 @@ const CAMPUSES: Campus[] = [
     height: 1200,
     sizes: "(max-width: 720px) 78vw, 380px",
     apply: true,
-    // The whole tower and its red roof.
-    position: "38% 50%",
+    // The whole tower and its red roof, centered.
+    position: "33% 50%",
   },
 ];
 
