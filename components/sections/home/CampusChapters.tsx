@@ -3,8 +3,24 @@ import Link from "next/link";
 import type { HomePageDict } from "@/lib/i18n/dictionary";
 import { ArrowRightIcon } from "../shared/icons";
 
-// Arched frames echo the arches of Royce Hall and the Campanile.
-const CAMPUSES = [
+// Arched frames echo the arches of Royce Hall and the Campanile. Cards,
+// images and dict.items are matched by index: keep the same order in every
+// language file. `apply` cards (new chapters still building their first
+// board) link to the board application on /apply with the chapter picked;
+// the others go to the volunteer form. `position` is each photo's own crop
+// in the "photo" frame (the Quarry keeps the frame's default).
+type Campus = {
+  chapter: string;
+  frame: "royce" | "tower" | "photo";
+  src: string;
+  width: number;
+  height: number;
+  sizes: string;
+  apply?: boolean;
+  position?: string;
+};
+
+const CAMPUSES: Campus[] = [
   {
     chapter: "ucla",
     frame: "royce",
@@ -31,15 +47,40 @@ const CAMPUSES = [
     height: 800,
     sizes: "(max-width: 720px) 78vw, 380px",
   },
-] as const;
+  {
+    chapter: "ucdavis",
+    frame: "photo",
+    src: "/images/campus/arboretum.webp",
+    width: 1280,
+    height: 720,
+    sizes: "(max-width: 720px) 78vw, 380px",
+    apply: true,
+    // The creek winding through the middle, wildflowers on both banks.
+    position: "55% 50%",
+  },
+  {
+    chapter: "sjsu",
+    frame: "photo",
+    src: "/images/campus/tower-hall.webp",
+    width: 1600,
+    height: 1200,
+    sizes: "(max-width: 720px) 78vw, 380px",
+    apply: true,
+    // The whole tower and its red roof, centered.
+    position: "33% 50%",
+  },
+];
 
 export function CampusChapters({
   dict,
   joinHref,
+  applyHref,
 }: {
   dict: HomePageDict["chapters"];
-  // Base join URL; the chapter is passed as ?chapter= to preselect the form.
+  // Base join and apply URLs; the chapter is passed as ?chapter= to
+  // preselect the form.
   joinHref: string;
+  applyHref: string;
 }) {
   return (
     <section className="pt0" id="chapters-home">
@@ -55,7 +96,7 @@ export function CampusChapters({
               <Link
                 key={c.chapter}
                 className="campus"
-                href={`${joinHref}?chapter=${c.chapter}#apply`}
+                href={c.apply ? `${applyHref}?chapter=${c.chapter}` : `${joinHref}?chapter=${c.chapter}#apply`}
               >
                 <div className={`campus-img ${c.frame}`}>
                   <Image
@@ -64,6 +105,7 @@ export function CampusChapters({
                     width={c.width}
                     height={c.height}
                     sizes={c.sizes}
+                    style={c.position ? { objectPosition: c.position } : undefined}
                   />
                 </div>
                 <div className="campus-body">

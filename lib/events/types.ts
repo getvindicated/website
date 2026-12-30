@@ -4,12 +4,14 @@
 // School or affiliation choices on the RSVP form. The label stored with an
 // RSVP is the English one in SCHOOL_LABELS; the page shows the translated
 // label from the dictionary.
-export const SCHOOLS = ["berkeley", "ucla", "ucsc", "other", "none"] as const;
+export const SCHOOLS = ["berkeley", "ucla", "ucsc", "ucdavis", "sjsu", "other", "none"] as const;
 export type School = (typeof SCHOOLS)[number];
 export const SCHOOL_LABELS: Record<School, string> = {
   berkeley: "UC Berkeley",
   ucla: "UCLA",
   ucsc: "UC Santa Cruz",
+  ucdavis: "UC Davis",
+  sjsu: "San José State",
   other: "Another school",
   none: "Not a student",
 };

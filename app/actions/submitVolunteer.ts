@@ -7,6 +7,7 @@ import { isValidLocale, type Locale } from "@/lib/i18n/config";
 const esc = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 import { isBot, rateLimiter } from "@/lib/spam-guard";
+import { isVolunteerChapter, type VolunteerChapter } from "@/lib/volunteer-chapters";
 
 interface VolunteerFormData {
   name: string;
@@ -30,10 +31,10 @@ interface VolunteerFormData {
 // 5 applications per IP per 10 minutes.
 const limited = rateLimiter(10 * 60 * 1000, 5);
 
-// Chapter value -> who should get the notification email.
-// Values must match the CHAPTERS options in app/[locale]/volunteer/page.tsx
-// ("ucla", "ucberkeley", "ucsc").
-const CHAPTER_RECIPIENTS: Record<string, { email: string; name: string }[]> = {
+// Chapter value -> who should get the notification email. Typed by
+// VOLUNTEER_CHAPTERS (lib/volunteer-chapters.ts), the form's dropdown, so
+// every chapter on the form must have recipients here.
+const CHAPTER_RECIPIENTS: Record<VolunteerChapter, { email: string; name: string }[]> = {
   ucla: [
     { email: "fionarhine@ucla.edu", name: "Fiona Wangsawidjaja" },
     { email: "prawira.j.william@gmail.com", name: "William Prawira" },
@@ -45,6 +46,9 @@ const CHAPTER_RECIPIENTS: Record<string, { email: string; name: string }[]> = {
     { email: "asvinod@ucsc.edu", name: "Ashwin Vinod" },
     { email: "gsambee@ucsc.edu", name: "Gundeep Sambee" },
   ],
+  // New chapters: Rana until they have leads.
+  ucdavis: [{ email: "ranadarwich05@gmail.com", name: "Rana Darwich" }],
+  sjsu: [{ email: "ranadarwich05@gmail.com", name: "Rana Darwich" }],
 };
 
 // Returns a result code; the form shows the matching message in the
@@ -70,10 +74,13 @@ export async function submitVolunteerApplication(
 
     // Falls back to the UCLA chapter leads for any unrecognized chapter
     // value so an application never silently goes nowhere.
-    const recipients = CHAPTER_RECIPIENTS[data.chapter] ?? CHAPTER_RECIPIENTS.ucla;
+    if (!isVolunteerChapter(data.chapter)) {
+      console.warn(`[volunteer] Unknown chapter "${data.chapter}": sending to the UCLA leads.`);
+    }
+    const recipients = isVolunteerChapter(data.chapter) ? CHAPTER_RECIPIENTS[data.chapter] : CHAPTER_RECIPIENTS.ucla;
 
     // Rana gets CC'd on every application regardless of chapter, so she
-    // has visibility across all three chapters as Executive Director.
+    // has visibility across all chapters as Executive Director.
     // ranadarwich05@gmail.com is CC'd on every application too (including
     // UCLA's), as a backup inbox alongside the outlook.com address.
     // Remove/edit this block if that's not what you want.
@@ -82,7 +89,8 @@ export async function submitVolunteerApplication(
         ? [{ email: "getvindicated@outlook.com", name: "Rana Darwich" }]
         : []),
       { email: "ranadarwich05@gmail.com", name: "Rana Darwich" },
-    ];
+      // Never CC someone who's already a recipient, so nothing arrives twice.
+    ].filter((c) => !recipients.some((r) => r.email.toLowerCase() === c.email.toLowerCase()));
 
     await sendEmail({
       sender: { email: "getvindicated@outlook.com", name: "VINdicated" },

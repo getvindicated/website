@@ -195,7 +195,7 @@
     },
     "chapters": {
       "title": "कैंपस में हमें ढूंढिए।",
-      "body": "हमारे चैप्टर UCLA, UC Berkeley और UC Santa Cruz में हैं। अपना चैप्टर ढूंढिए और किसी मीटिंग में आइए।",
+      "body": "हमारे चैप्टर UCLA, UC Berkeley, UC Santa Cruz, UC Davis और San José State में हैं। अपना चैप्टर ढूंढिए और किसी मीटिंग में आइए।",
       "items": [
         {
           "tag": "UCLA",
@@ -217,6 +217,20 @@
           "body": "ग्राहक सुरक्षा के तकनीकी पहलू पर काम करता है, और कार बिक्री में एल्गोरिदम और AI के भेदभाव की स्टडी करता है।",
           "cta": "UCSC से जुड़ें",
           "alt": "UC Santa Cruz का Quarry Amphitheater, चारों तरफ रेडवुड के पेड़"
+        },
+        {
+          "tag": "UC Davis",
+          "title": "Arboretum आइए",
+          "body": "UC में हमारा सबसे नया चैप्टर। अभी अपना पहला बोर्ड बना रहा है।",
+          "cta": "UC Davis से जुड़ें",
+          "alt": "वसंत में UC Davis का Arboretum, पीले जंगली फूलों के बीच से घूमती एक नदी"
+        },
+        {
+          "tag": "San José State",
+          "title": "Tower Hall आइए",
+          "body": "UC के बाहर हमारा पहला चैप्टर। अभी अपना पहला बोर्ड बना रहा है।",
+          "cta": "SJSU से जुड़ें",
+          "alt": "San José State University का Tower Hall, ताड़ के पेड़ों और हरे लॉन के साथ"
         }
       ]
     },
@@ -457,8 +471,8 @@
     },
     "zoom": {
       "label": "VINdicated चैप्टर्स की तस्वीरें",
-      "titleLine1": "UCLA, UC Berkeley,",
-      "titleLine2": "और UC Santa Cruz।",
+      "titleLine1": "UCLA, UC Berkeley, UC Santa Cruz,",
+      "titleLine2": "UC Davis और San José State।",
       "body": "स्टूडेंट्स जो यह पक्का करते हैं कि कोई भी बिना तैयारी के डीलर के पास न जाए।",
       "pause": "स्लाइडशो रोकें",
       "play": "स्लाइडशो चलाएं",
@@ -477,7 +491,7 @@
     },
     "photos": {
       "title": "हमारे चैप्टर",
-      "body": "UCLA, UC Berkeley और UC Santa Cruz के स्टूडेंट्स जो टेबलिंग करते हैं, सिखाते हैं और कार खरीदने पर रिसर्च करते हैं।",
+      "body": "UCLA, UC Berkeley, UC Santa Cruz, UC Davis और San José State के स्टूडेंट्स जो टेबलिंग करते हैं, सिखाते हैं और कार खरीदने पर रिसर्च करते हैं।",
       "items": [
         {
           "alt": "VINdicated के वॉलंटियर UC Berkeley कैंपस में VINdicated बैनर के पास टेबलिंग करते हुए"
@@ -1793,6 +1807,20 @@
           "school": "यूनिवर्सिटी ऑफ कैलिफोर्निया, सांता क्रूज़",
           "focus": "कार बिक्री में एल्गोरिदम के भेदभाव और AI के पक्षपात पर ध्यान।",
           "leads": "Ashwin Vinod, प्रेसिडेंट · Gundeep Sambee, इंटरनल वाइस प्रेसिडेंट"
+        },
+        {
+          "tag": "UC Davis",
+          "name": "UC Davis चैप्टर",
+          "school": "यूनिवर्सिटी ऑफ कैलिफोर्निया, डेविस",
+          "focus": "नया चैप्टर, अपना पहला बोर्ड बना रहा है।",
+          "leads": "Ryan Lei, प्रेसिडेंट"
+        },
+        {
+          "tag": "San José State",
+          "name": "San José State चैप्टर",
+          "school": "सैन होज़े स्टेट यूनिवर्सिटी",
+          "focus": "नया चैप्टर, अपना पहला बोर्ड बना रहा है।",
+          "leads": ""
         }
       ]
     },
@@ -2530,6 +2558,8 @@
         "berkeley": "UC Berkeley",
         "ucla": "UCLA",
         "ucsc": "UC Santa Cruz",
+        "ucdavis": "UC Davis",
+        "sjsu": "San José State",
         "other": "कोई और स्कूल",
         "none": "स्टूडेंट नहीं"
       },
@@ -2597,7 +2627,8 @@
       "berkeley": "UC Berkeley",
       "ucla": "UCLA",
       "ucsc": "UC Santa Cruz",
-      "ucdavis": "UC Davis"
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "status": {
       "open": "खुला है",

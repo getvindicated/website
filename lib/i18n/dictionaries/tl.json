@@ -195,7 +195,7 @@
     },
     "chapters": {
       "title": "Hanapin kami sa campus.",
-      "body": "May chapter kami sa UCLA, UC Berkeley, at UC Santa Cruz. Hanapin ang sa'yo at pumunta sa isang meeting.",
+      "body": "May chapter kami sa UCLA, UC Berkeley, UC Santa Cruz, UC Davis, at San José State. Hanapin ang sa'yo at pumunta sa isang meeting.",
       "items": [
         {
           "tag": "UCLA",
@@ -217,6 +217,20 @@
           "body": "Nakatutok sa technical na bahagi ng consumer protection, at pinag-aaralan ang diskriminasyon ng mga algorithm at AI sa pagbebenta ng kotse.",
           "cta": "Sumali sa UCSC",
           "alt": "Ang Quarry Amphitheater sa UC Santa Cruz, napapalibutan ng mga redwood"
+        },
+        {
+          "tag": "UC Davis",
+          "title": "Pumunta sa Arboretum",
+          "body": "Ang pinakabago naming chapter sa UC. Binubuo pa ang una nitong board.",
+          "cta": "Sumali sa UC Davis",
+          "alt": "Ang UC Davis Arboretum tuwing tagsibol, may sapang dumadaloy sa gitna ng mga dilaw na ligaw na bulaklak"
+        },
+        {
+          "tag": "San José State",
+          "title": "Pumunta sa Tower Hall",
+          "body": "Ang una naming chapter sa labas ng mga UC. Binubuo pa ang una nitong board.",
+          "cta": "Sumali sa SJSU",
+          "alt": "Ang Tower Hall sa San José State University, may mga puno ng palma at berdeng damuhan"
         }
       ]
     },
@@ -457,8 +471,8 @@
     },
     "zoom": {
       "label": "Mga litrato ng mga chapter ng VINdicated",
-      "titleLine1": "UCLA, UC Berkeley,",
-      "titleLine2": "at UC Santa Cruz.",
+      "titleLine1": "UCLA, UC Berkeley, UC Santa Cruz,",
+      "titleLine2": "UC Davis, at San José State.",
       "body": "Mga estudyanteng sinisigurong walang papasok sa dealership nang hindi handa.",
       "pause": "I-pause ang slideshow",
       "play": "I-play ang slideshow",
@@ -477,7 +491,7 @@
     },
     "photos": {
       "title": "Ang mga chapter namin",
-      "body": "Mga estudyante sa UCLA, UC Berkeley, at UC Santa Cruz na nagta-tabling, nagtuturo, at nagre-research tungkol sa pagbili ng kotse.",
+      "body": "Mga estudyante sa UCLA, UC Berkeley, UC Santa Cruz, UC Davis, at San José State na nagta-tabling, nagtuturo, at nagre-research tungkol sa pagbili ng kotse.",
       "items": [
         {
           "alt": "Mga volunteer ng VINdicated na nagta-tabling sa UC Berkeley campus, katabi ang banner ng VINdicated"
@@ -1793,6 +1807,20 @@
           "school": "University of California, Santa Cruz",
           "focus": "Nakatutok sa diskriminasyon ng mga algorithm at bias ng AI sa pagbebenta ng kotse.",
           "leads": "Ashwin Vinod, President · Gundeep Sambee, Internal Vice President"
+        },
+        {
+          "tag": "UC Davis",
+          "name": "UC Davis Chapter",
+          "school": "University of California, Davis",
+          "focus": "Bagong chapter, binubuo pa ang una nitong board.",
+          "leads": "Ryan Lei, President"
+        },
+        {
+          "tag": "San José State",
+          "name": "San José State Chapter",
+          "school": "San José State University",
+          "focus": "Bagong chapter, binubuo pa ang una nitong board.",
+          "leads": ""
         }
       ]
     },
@@ -2530,6 +2558,8 @@
         "berkeley": "UC Berkeley",
         "ucla": "UCLA",
         "ucsc": "UC Santa Cruz",
+        "ucdavis": "UC Davis",
+        "sjsu": "San José State",
         "other": "Ibang school",
         "none": "Hindi estudyante"
       },
@@ -2597,7 +2627,8 @@
       "berkeley": "UC Berkeley",
       "ucla": "UCLA",
       "ucsc": "UC Santa Cruz",
-      "ucdavis": "UC Davis"
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "status": {
       "open": "Bukas",

@@ -90,7 +90,7 @@ export default async function HomePage({
       />
       {surveyPublic() && <SurveyInvite dict={dict.surveyPage.home} href={href("/survey")} />}
       <EqualFooting dict={home.footing} />
-      <CampusChapters dict={home.chapters} joinHref={href("/join")} />
+      <CampusChapters dict={home.chapters} joinHref={href("/join")} applyHref={href("/apply")} />
       <FollowLinks dict={home.follow} />
       <Pillars dict={home.pillars} ppiHref={ppi} fraudHref={fraud} />
       <FreeResources dict={home.free} />

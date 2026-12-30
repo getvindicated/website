@@ -195,7 +195,7 @@
     },
     "chapters": {
       "title": "来校园找我们。",
-      "body": "我们在 UCLA、UC Berkeley 和 UC Santa Cruz 都有分会。找到你学校的，来参加一次聚会吧。",
+      "body": "我们在 UCLA、UC Berkeley、UC Santa Cruz、UC Davis 和 San José State 都有分会。找到你学校的，来参加一次聚会吧。",
       "items": [
         {
           "tag": "UCLA",
@@ -217,6 +217,20 @@
           "body": "做消费者保护的技术方面，研究买车时算法和 AI 带来的歧视和偏见。",
           "cta": "加入 UCSC 分会",
           "alt": "UC Santa Cruz 的 Quarry 露天剧场，四周是红杉树"
+        },
+        {
+          "tag": "UC Davis",
+          "title": "来 Arboretum 植物园",
+          "body": "我们最新的 UC 分会，正在组建第一届理事会。",
+          "cta": "加入 UC Davis 分会",
+          "alt": "春天的 UC Davis Arboretum 植物园，一条小溪蜿蜒穿过黄色的野花"
+        },
+        {
+          "tag": "San José State",
+          "title": "来 Tower Hall",
+          "body": "我们在 UC 之外的第一个分会，正在组建第一届理事会。",
+          "cta": "加入 SJSU 分会",
+          "alt": "San José State University 的 Tower Hall，旁边有棕榈树和绿色草坪"
         }
       ]
     },
@@ -457,8 +471,8 @@
     },
     "zoom": {
       "label": "VINdicated 各分会的照片",
-      "titleLine1": "UCLA、UC Berkeley",
-      "titleLine2": "和 UC Santa Cruz。",
+      "titleLine1": "UCLA、UC Berkeley、UC Santa Cruz、",
+      "titleLine2": "UC Davis 和 San José State。",
       "body": "一群学生，想让每个人走进车行前都有准备。",
       "pause": "暂停播放",
       "play": "播放照片",
@@ -477,7 +491,7 @@
     },
     "photos": {
       "title": "我们的分会",
-      "body": "UCLA、UC Berkeley 和 UC Santa Cruz 的学生，在校园摆摊、讲课，研究买车的事。",
+      "body": "UCLA、UC Berkeley、UC Santa Cruz、UC Davis 和 San José State 的学生，在校园摆摊、讲课，研究买车的事。",
       "items": [
         {
           "alt": "VINdicated 志愿者在 UC Berkeley 校园里摆摊，旁边挂着 VINdicated 的横幅"
@@ -1793,6 +1807,20 @@
           "school": "加州大学圣克鲁兹分校",
           "focus": "研究卖车时算法和 AI 带来的歧视和偏见。",
           "leads": "Ashwin Vinod，会长 · Gundeep Sambee，内部副会长"
+        },
+        {
+          "tag": "UC Davis",
+          "name": "UC Davis 分会",
+          "school": "加州大学戴维斯分校",
+          "focus": "新分会，正在组建第一届理事会。",
+          "leads": "Ryan Lei，会长"
+        },
+        {
+          "tag": "San José State",
+          "name": "San José State 分会",
+          "school": "圣何塞州立大学",
+          "focus": "新分会，正在组建第一届理事会。",
+          "leads": ""
         }
       ]
     },
@@ -2530,6 +2558,8 @@
         "berkeley": "UC Berkeley",
         "ucla": "UCLA",
         "ucsc": "UC Santa Cruz",
+        "ucdavis": "UC Davis",
+        "sjsu": "San José State",
         "other": "其他学校",
         "none": "不是学生"
       },
@@ -2597,7 +2627,8 @@
       "berkeley": "UC Berkeley",
       "ucla": "UCLA",
       "ucsc": "UC Santa Cruz",
-      "ucdavis": "UC Davis"
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "status": {
       "open": "开放中",

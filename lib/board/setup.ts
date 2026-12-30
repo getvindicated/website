@@ -83,6 +83,22 @@ async function setup() {
   await negotiationFlyer(sql);
   await negotiationTranslations(sql);
   await openUcDavisApplications(sql);
+  await openSjsuApplications(sql);
+}
+
+// San José State is a new chapter, set up like UC Davis below: open its
+// board applications once (open, no deadline, the team positions), never
+// over settings already saved, and without touching any other chapter.
+export const SJSU_POSITIONS = ["Software & Data", "Research", "Outreach"];
+async function openSjsuApplications(sql: ReturnType<typeof db>) {
+  await sql.begin(async (tx) => {
+    const [first] = await tx`INSERT INTO board_changes (name) VALUES ('2026-12-29-sjsu-applications')
+      ON CONFLICT DO NOTHING RETURNING name`;
+    if (!first) return;
+    const value = { ...defaultConfig(), open: true, positions: SJSU_POSITIONS };
+    await tx`INSERT INTO board_settings (chapter, key, value) VALUES ('sjsu', 'applications', ${tx.json(value as never)})
+      ON CONFLICT (chapter, key) DO NOTHING`;
+  });
 }
 
 // UC Davis is a new chapter: open its board applications once, with

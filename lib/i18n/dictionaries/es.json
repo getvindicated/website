@@ -195,7 +195,7 @@
     },
     "chapters": {
       "title": "Búscanos en tu universidad.",
-      "body": "Tenemos grupos en UCLA, UC Berkeley y UC Santa Cruz. Encuentra el tuyo y ven a una reunión.",
+      "body": "Tenemos grupos en UCLA, UC Berkeley, UC Santa Cruz, UC Davis y San José State. Encuentra el tuyo y ven a una reunión.",
       "items": [
         {
           "tag": "UCLA",
@@ -217,6 +217,20 @@
           "body": "Trabaja en el lado técnico de la protección al consumidor: estudia la discriminación de los algoritmos y los sesgos de la inteligencia artificial en la venta de carros.",
           "cta": "Únete en UCSC",
           "alt": "El Quarry Amphitheater de UC Santa Cruz, rodeado de secuoyas"
+        },
+        {
+          "tag": "UC Davis",
+          "title": "Ve al Arboretum",
+          "body": "Nuestro grupo más nuevo en los UC. Está formando su primera mesa directiva.",
+          "cta": "Únete en UC Davis",
+          "alt": "El Arboretum de UC Davis en primavera, con un arroyo que serpentea entre flores silvestres amarillas"
+        },
+        {
+          "tag": "San José State",
+          "title": "Ve a Tower Hall",
+          "body": "Nuestro primer grupo fuera de los UC. Está formando su primera mesa directiva.",
+          "cta": "Únete en SJSU",
+          "alt": "Tower Hall en San José State University, con palmeras y un jardín verde"
         }
       ]
     },
@@ -457,8 +471,8 @@
     },
     "zoom": {
       "label": "Fotos de los grupos de VINdicated",
-      "titleLine1": "UCLA, UC Berkeley",
-      "titleLine2": "y UC Santa Cruz.",
+      "titleLine1": "UCLA, UC Berkeley, UC Santa Cruz,",
+      "titleLine2": "UC Davis y San José State.",
       "body": "Estudiantes que se aseguran de que nadie llegue al lote sin estar preparado.",
       "pause": "Pausar las fotos",
       "play": "Ver las fotos",
@@ -477,7 +491,7 @@
     },
     "photos": {
       "title": "Nuestros grupos",
-      "body": "Estudiantes de UCLA, UC Berkeley y UC Santa Cruz que ponen mesas informativas, enseñan e investigan sobre la compra de carros.",
+      "body": "Estudiantes de UCLA, UC Berkeley, UC Santa Cruz, UC Davis y San José State que ponen mesas informativas, enseñan e investigan sobre la compra de carros.",
       "items": [
         {
           "alt": "Voluntarios de VINdicated con una mesa informativa en UC Berkeley, junto a una manta de VINdicated"
@@ -1793,6 +1807,20 @@
           "school": "Universidad de California, Santa Cruz",
           "focus": "Estudia cómo los algoritmos y la inteligencia artificial pueden discriminar a la gente cuando compra un carro.",
           "leads": "Ashwin Vinod, presidente · Gundeep Sambee, vicepresidente interno"
+        },
+        {
+          "tag": "UC Davis",
+          "name": "Grupo de UC Davis",
+          "school": "Universidad de California, Davis",
+          "focus": "Grupo nuevo, formando su primera mesa directiva.",
+          "leads": "Ryan Lei, presidente"
+        },
+        {
+          "tag": "San José State",
+          "name": "Grupo de San José State",
+          "school": "Universidad Estatal de San José",
+          "focus": "Grupo nuevo, formando su primera mesa directiva.",
+          "leads": ""
         }
       ]
     },
@@ -2530,6 +2558,8 @@
         "berkeley": "UC Berkeley",
         "ucla": "UCLA",
         "ucsc": "UC Santa Cruz",
+        "ucdavis": "UC Davis",
+        "sjsu": "San José State",
         "other": "Otra escuela",
         "none": "No soy estudiante"
       },
@@ -2597,7 +2627,8 @@
       "berkeley": "UC Berkeley",
       "ucla": "UCLA",
       "ucsc": "UC Santa Cruz",
-      "ucdavis": "UC Davis"
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "status": {
       "open": "Abierta",

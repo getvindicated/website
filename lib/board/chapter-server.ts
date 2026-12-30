@@ -89,6 +89,30 @@ export const CHAPTER_SERVER: Record<ChapterId, ChapterServer> = {
       cc: [],
     },
   },
+  // San José State is new, like UC Davis: Rana runs it, and gets its
+  // applications, until it has a lead. Emails go from BOARD_INVITE_FROM's address.
+  sjsu: {
+    cookie: "board_session_sjsu",
+    from: null,
+    eventsFrom: "VINdicated at SJSU",
+    hubAdmins: [],
+    organizer: { email: "ranadarwich05@gmail.com", name: "Rana Darwich", short: "Rana" },
+    passwords: [
+      ["admin", "BOARD_SJSU_ADMIN_PASSWORD"],
+      ["member", "BOARD_SJSU_PASSWORD"],
+    ],
+    submissions: {
+      subjectPrefix: "[VINdicated SJSU]",
+      to: [{ email: "ranadarwich05@gmail.com", name: "Rana Darwich", short: "Rana" }],
+      cc: [],
+      techTeams: [],
+      techTo: [],
+    },
+    applications: {
+      to: [{ email: "ranadarwich05@gmail.com", name: "Rana Darwich", short: "Rana" }],
+      cc: [],
+    },
+  },
   berkeley: {
     cookie: "board_session",
     from: { name: "Rana", email: "president@getvindicated.org" },
