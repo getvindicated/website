@@ -177,11 +177,7 @@ export function AssignmentsTab() {
   return (
     <section>
       <h2>{round ? chapter.roundLabel(round, true) : "Deliverables"}</h2>
-      {rule && (
-        <p className="note">
-          <strong>The rule:</strong> {rule}
-        </p>
-      )}
+      {rule && <p className="note">{rule.charAt(0).toUpperCase() + rule.slice(1)}</p>}
       {!rule && round?.note && <p className="note">{round.note}</p>}
       {admin && (
         <p className="admin-row">

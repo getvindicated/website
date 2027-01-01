@@ -6,7 +6,7 @@
 // picker, built for phones); any chapter can switch. Nothing secret goes in this file: it's shipped to
 // the browser. Passwords and email recipients are in chapter-server.ts.
 
-import { KEY_DATES, PIR, PROJECTS, QUICK_LINKS, RULE, TEAM_ORDER, TERM, WEEKS } from "./static";
+import { KEY_DATES, PIR, PROJECTS, QUICK_LINKS, RULE, SUBMIT, TEAM_ORDER, TERM, WEEKS } from "./static";
 import type { Round, Tab } from "./types";
 
 export const CHAPTER_IDS = ["berkeley", "ucla", "ucsc", "ucdavis", "sjsu"] as const;
@@ -132,12 +132,7 @@ const BERKELEY: ChapterConfig = {
     timeline: { title: "6-week calendar", tracks: ["Data", "Backend", "App"], weeks: WEEKS, graceDays: 2 },
   },
   meetings: { heading: "Meeting Summaries & Recordings", note: null, attendance: false },
-  submit: {
-    note: "This form emails your submission and any files to Rana. Attach proof or paste a link to it in the notes.",
-    placeholder: "Paste your write-up, call notes, links, or anything Rana should read.",
-    filesLabel: "Proof (required unless you paste a link above): screenshots, docs, call logs. Up to 14 MB in total.",
-    needProof: "Add proof: attach a file or paste a link to your post, doc or PR.",
-  },
+  submit: SUBMIT,
   myPage: {
     meetingLine: null,
     teamTrack: { Data: "Data", Software: "App" },
@@ -253,11 +248,12 @@ const UCLA: ChapterConfig = {
     timeline: { title: "Fall quarter timeline", tracks: ["Data", "Research", "Outreach", "High school"], weeks: UCLA_WEEKS, graceDays: 0 },
   },
   meetings: { heading: "Board Meetings", note: "Sundays, 6–6:30pm.", attendance: true },
+  // UCLA takes a written update on its own, no link or file needed.
   submit: {
-    note: "This form emails your update and any files to the board. Attach files or paste links in the notes.",
-    placeholder: "Paste your update, links, or anything Fiona should read.",
-    filesLabel: "Files: docs, screenshots, designs. Up to 14 MB in total.",
-    needProof: "Add an update or attach a file before submitting.",
+    note: "Drop your work here when you're done. A quick note, a link, screenshots or docs all work.",
+    placeholder: "Paste a link or write a quick note.",
+    filesLabel: "Files (optional). Up to 14 MB total.",
+    needProof: "Add a note, a link or a file so we can see what you did.",
   },
   myPage: {
     meetingLine: "Board meeting, Sundays 6–6:30pm",
@@ -299,7 +295,7 @@ const UCSC: ChapterConfig = {
   },
   roleLabels: { admin: "admin", member: "board member" },
   teams: ["Software & Data", "Research", "Marketing"],
-  rule: "every task lists the proof it needs. \"I reached out\" is not proof. If any of your deliverables is missing after the deadline, tell Ashwin before the deadline, not after.",
+  rule: RULE,
   proofRequired: true,
   weekly: false,
   roundLabel: (r, current) =>
@@ -324,12 +320,7 @@ const UCSC: ChapterConfig = {
   },
   projects: { groups: PROJECTS, sections: [], timeline: { title: "Calendar", tracks: [], weeks: [], graceDays: 2 } },
   meetings: { heading: "Meeting Summaries & Recordings", note: null, attendance: false },
-  submit: {
-    note: "This form emails your submission and any files to Ashwin. Attach proof or paste a link to it in the notes.",
-    placeholder: "Paste your write-up, notes, links, or anything Ashwin should read.",
-    filesLabel: "Proof (required unless you paste a link above): screenshots, docs, links. Up to 14 MB in total.",
-    needProof: "Add proof: attach a file or paste a link to your post, doc or PR.",
-  },
+  submit: SUBMIT,
   myPage: { meetingLine: null, teamTrack: {}, teamNote: {} },
 };
 
@@ -355,7 +346,7 @@ const UCDAVIS: ChapterConfig = {
   },
   roleLabels: { admin: "admin", member: "board member" },
   teams: ["Software & Data", "Research", "Outreach"],
-  rule: "every task lists the proof it needs. \"I reached out\" is not proof. If any of your deliverables is missing after the deadline, tell Rana before the deadline, not after.",
+  rule: RULE,
   proofRequired: true,
   weekly: false,
   roundLabel: (r, current) =>
@@ -380,12 +371,7 @@ const UCDAVIS: ChapterConfig = {
   },
   projects: { groups: PROJECTS, sections: [], timeline: { title: "Calendar", tracks: [], weeks: [], graceDays: 2 } },
   meetings: { heading: "Meeting Summaries & Recordings", note: null, attendance: false },
-  submit: {
-    note: "This form emails your submission and any files to Rana. Attach proof or paste a link to it in the notes.",
-    placeholder: "Paste your write-up, notes, links, or anything Rana should read.",
-    filesLabel: "Proof (required unless you paste a link above): screenshots, docs, links. Up to 14 MB in total.",
-    needProof: "Add proof: attach a file or paste a link to your post, doc or PR.",
-  },
+  submit: SUBMIT,
   myPage: { meetingLine: null, teamTrack: {}, teamNote: {} },
 };
 
@@ -411,7 +397,7 @@ const SJSU: ChapterConfig = {
   },
   roleLabels: { admin: "admin", member: "board member" },
   teams: ["Software & Data", "Research", "Outreach"],
-  rule: "every task lists the proof it needs. \"I reached out\" is not proof. If any of your deliverables is missing after the deadline, tell Rana before the deadline, not after.",
+  rule: RULE,
   proofRequired: true,
   weekly: false,
   roundLabel: (r, current) =>
@@ -436,12 +422,7 @@ const SJSU: ChapterConfig = {
   },
   projects: { groups: PROJECTS, sections: [], timeline: { title: "Calendar", tracks: [], weeks: [], graceDays: 2 } },
   meetings: { heading: "Meeting Summaries & Recordings", note: null, attendance: false },
-  submit: {
-    note: "This form emails your submission and any files to Rana. Attach proof or paste a link to it in the notes.",
-    placeholder: "Paste your write-up, notes, links, or anything Rana should read.",
-    filesLabel: "Proof (required unless you paste a link above): screenshots, docs, links. Up to 14 MB in total.",
-    needProof: "Add proof: attach a file or paste a link to your post, doc or PR.",
-  },
+  submit: SUBMIT,
   myPage: { meetingLine: null, teamTrack: {}, teamNote: {} },
 };
 

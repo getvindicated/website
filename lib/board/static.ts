@@ -22,8 +22,18 @@ export const KEY_DATES: [date: string, text: string][] = [
   ["2026-11-06", "Price Is Right: final demo"],
 ];
 
+// The Assignments tab's note for every hub that shows one. It starts lower
+// case because it's stored that way; the tab capitalizes the first letter.
 export const RULE =
-  "every task lists the proof it needs. \"I reached out\" is not proof. If any of your deliverables is missing after the deadline, you are removed from the board. No extensions unless you ask Rana before the deadline.";
+  "add a link, screenshot or doc when you finish something so everyone can see it. Running behind? Just say so before the due date and we'll figure it out.";
+
+// The submit form's wording for hubs that need a link or a file.
+export const SUBMIT = {
+  note: "Drop your work here when you're done. Links, screenshots and docs all work.",
+  placeholder: "Paste a link or write a quick note.",
+  filesLabel: "Files (or just paste a link above). Up to 14 MB total.",
+  needProof: "Add a link or a file so we can see what you made.",
+};
 
 export const TEAM_ORDER = ["Data", "Software", "Research & Legal", "Outreach"] as const;
 

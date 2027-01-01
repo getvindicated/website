@@ -198,9 +198,3 @@ export function submissionRecipients(chapter: ChapterId, team: string) {
 export function applicationRecipients(chapter: ChapterId) {
   return CHAPTER_SERVER[chapter].applications;
 }
-
-// Short names for the submit form, without email addresses.
-export function recipientNames(chapter: ChapterId) {
-  const s = CHAPTER_SERVER[chapter].submissions;
-  return { base: s.to.map((p) => p.short), tech: s.techTo.map((p) => p.short), techTeams: s.techTeams };
-}

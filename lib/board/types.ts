@@ -118,9 +118,6 @@ export type BoardData = {
   // Who this browser picked on My page ("Viewing as"), or null. Members see
   // announcements addressed to that person.
   viewerId: number | null;
-  // First names of who a submission goes to: everyone, and the extra
-  // people for submitters on `techTeams`.
-  recipients: { base: string[]; tech: string[]; techTeams: string[] };
   members: Member[];
   assignments: Assignment[];
   submissions: Submission[];

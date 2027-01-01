@@ -169,7 +169,7 @@ try {
   await saanvi.fill("#sub-note", "First draft is in the doc.");
   await saanvi.setInputFiles("#sub-file", { name: "draft.txt", mimeType: "text/plain", buffer: Buffer.from("draft") });
   await saanvi.click('dialog button[type=submit]');
-  ok((await toastLike(saanvi, /Submitted/)) === "Submitted! Ashwin got an email.", "toast: Submitted! Ashwin got an email.");
+  ok((await toastLike(saanvi, /Got it/)) === "Got it, thanks!", "toast: Got it, thanks!");
   await settle(saanvi);
   const [sub] = await sql`SELECT person, body, filenames FROM board_submissions WHERE chapter = 'ucsc' ORDER BY id DESC LIMIT 1`;
   ok(sub && sub.person === "Saanvi" && sub.body.includes("https://example.com/draft") && sub.filenames.includes("draft.txt"), "the submission is stored with the link, note and file");
@@ -179,6 +179,8 @@ try {
   const state = async (text) => (await saanvi.locator(".task", { hasText: text }).locator(".pill").innerText()).trim();
   ok((await state("Draft the Instagram intro post")) === "Done", "the task is marked Done");
   await saanvi.locator(".task", { hasText: "Pick four photos" }).locator('button:has-text("Submit")').click();
+  // A link too: hubs with proofRequired (UCSC since Nov 6) refuse a note alone.
+  await saanvi.fill("#sub-link", "https://example.com/photos");
   await saanvi.fill("#sub-note", "Picked them.");
   await saanvi.click('dialog button[type=submit]');
   await toast(saanvi);
