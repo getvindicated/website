@@ -1,7 +1,7 @@
 // The VINdicated roster. Positions and bios are translated, so they live in
 // the dictionaries under team.members, keyed by `name`.
 
-export type Chapter = "leadership" | "ucla" | "ucb" | "ucsc";
+export type Chapter = "leadership" | "ucla" | "ucb" | "ucsc" | "ucdavis" | "sjsu";
 export type Social = {
 	platform: "linkedin" | "github" | "instagram" | "website";
 	href: string;
@@ -40,7 +40,7 @@ export type TeamMember = {
 };
 
 // Order here is the actual rendering order -- deliberately mixed round-robin
-// across leadership/UCLA/Berkeley/UCSC so no chapter clusters together.
+// across leadership and the chapters so no chapter clusters together.
 // Hidden members (off the current roster) are appended
 // at the end and excluded from `resolved` below. Translations are looked up
 // by `name` (see `resolved` below), not by position in this array, so
@@ -65,6 +65,17 @@ export const team: TeamMember[] = [
 		socials: [{ platform: "website", href: "https://aiea-lab.github.io" }],
 	},
 	{
+		name: "Ryan Lei",
+		photo: "/team/ryan.jpg",
+		chapter: "ucdavis",
+	},
+	{
+		name: "Naima Syed",
+		// No photo yet: her initials show.
+		photo: null,
+		chapter: "sjsu",
+	},
+	{
 		name: "Rizwaan Bana",
 		video: video("rizwaan-bana", "0:07", "portrait"),
 		photo: "/team/rizwaan.jpg",
@@ -75,6 +86,11 @@ export const team: TeamMember[] = [
 		name: "William Prawira",
 		photo: "/team/william.jpg",
 		chapter: "ucla",
+	},
+	{
+		name: "Harsh Sheth",
+		photo: "/team/harsh.png",
+		chapter: "ucdavis",
 	},
 	{
 		name: "Ayat Ashraf",

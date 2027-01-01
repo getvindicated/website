@@ -18,7 +18,7 @@ export type RosterMember = {
 };
 
 type Filter = "all" | Chapter;
-const FILTERS: Filter[] = ["all", "leadership", "ucla", "ucb", "ucsc"];
+const FILTERS: Filter[] = ["all", "leadership", "ucla", "ucb", "ucsc", "ucdavis", "sjsu"];
 const BIO_LIMIT = 200;
 
 const initials = (name: string) =>
