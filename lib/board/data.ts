@@ -1,7 +1,7 @@
 import "server-only";
 import { db } from "./db";
 import { ensureSetup } from "./setup";
-import { CHAPTER_SERVER, recipientNames } from "./chapter-server";
+import { CHAPTER_SERVER } from "./chapter-server";
 import { listScheduled } from "./schedule-server";
 import { getSettings } from "./settings-server";
 import { listLog } from "./changelog";
@@ -61,7 +61,6 @@ export async function loadBoard(user: BoardUser, viewerId: number | null = null)
     scheduled,
     organizerEmail: admin ? CHAPTER_SERVER[c].organizer.email : null,
     viewerId: viewer?.id ?? null,
-    recipients: recipientNames(c),
     members: people,
     assignments: plain(assignments),
     submissions: plain(submissions),

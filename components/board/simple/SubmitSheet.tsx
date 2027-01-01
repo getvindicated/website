@@ -4,14 +4,14 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import type { Assignment, Member } from "@/lib/board/types";
 import { MAX_ATTACHMENT_BYTES, TOO_BIG, isEmail } from "@/lib/board/submit-rules";
 import { useBoard } from "../BoardApp";
-import { apiCall, listNames } from "../util";
+import { apiCall } from "../util";
 import { useSimple } from "./shared";
 
 // "Submit: {task}": a link, a note and/or a file. It goes through the same
 // submission route as the classic hub, which stores it, emails the chapter's
-// submission recipients and marks the task done.
+// submission recipients and marks the task done. Who it goes to isn't shown.
 export function SubmitSheet({ task, me, onClose }: { task: Assignment; me: Member; onClose: () => void }) {
-  const { chapter, data, refresh } = useBoard();
+  const { chapter, refresh } = useBoard();
   const { toast } = useSimple();
   const ref = useRef<HTMLDialogElement>(null);
   const [link, setLink] = useState("");
@@ -21,7 +21,6 @@ export function SubmitSheet({ task, me, onClose }: { task: Assignment; me: Membe
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const needsEmail = !isEmail(me.email.trim());
-  const to = listNames(data.recipients.base) || chapter.contact;
 
   useEffect(() => {
     const d = ref.current;
@@ -47,7 +46,7 @@ export function SubmitSheet({ task, me, onClose }: { task: Assignment; me: Membe
     setBusy(false);
     if (err) return setError(err);
     ref.current?.close();
-    toast(`Submitted! ${to} got an email.`);
+    toast("Got it, thanks!");
     refresh();
   }
 
@@ -73,7 +72,7 @@ export function SubmitSheet({ task, me, onClose }: { task: Assignment; me: Membe
           <label className="f" htmlFor="sub-email">
             Your email
             <input id="sub-email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
-            <span className="hint">There&apos;s no email on file for you, so {to} can reply here.</span>
+            <span className="hint">There&apos;s no email on file for you, so replies can reach you here.</span>
           </label>
         )}
         {error && (

@@ -8,7 +8,8 @@ import ucla from "./starter-ucla.json";
 import ucsc from "./starter-ucsc.json";
 import { seedSettings } from "./settings-server";
 import { CHAPTER_SERVER } from "./chapter-server";
-import { UCLA_ROW2, chapterConfig } from "./chapters";
+import { UCLA_ROW2, chapterConfig, type ChapterId } from "./chapters";
+import { RULE } from "./static";
 import { NEGOTIATION_TRANSLATIONS } from "@/lib/events/seed-translations";
 import { defaultConfig } from "@/lib/apply/rules";
 
@@ -84,6 +85,37 @@ async function setup() {
   await negotiationTranslations(sql);
   await openUcDavisApplications(sql);
   await openSjsuApplications(sql);
+  await relaxRule(sql);
+}
+
+// The Assignments tab's rule as each hub first saved it (copied from the
+// code's default into board_settings). UCLA never had one.
+const OLD_RULES: Partial<Record<ChapterId, string>> = {
+  berkeley:
+    "every task lists the proof it needs. \"I reached out\" is not proof. If any of your deliverables is missing after the deadline, you are removed from the board. No extensions unless you ask Rana before the deadline.",
+  ucsc: "every task lists the proof it needs. \"I reached out\" is not proof. If any of your deliverables is missing after the deadline, tell Ashwin before the deadline, not after.",
+  ucdavis:
+    "every task lists the proof it needs. \"I reached out\" is not proof. If any of your deliverables is missing after the deadline, tell Rana before the deadline, not after.",
+  sjsu: "every task lists the proof it needs. \"I reached out\" is not proof. If any of your deliverables is missing after the deadline, tell Rana before the deadline, not after.",
+};
+
+// Once (Jan 1, 2027): switch each hub's saved rule to the relaxed wording,
+// but only where it is still exactly the old default. A rule an admin
+// edited is left alone, and the server log names that hub.
+async function relaxRule(sql: ReturnType<typeof db>) {
+  await sql.begin(async (tx) => {
+    const [first] = await tx`INSERT INTO board_changes (name) VALUES ('2027-01-01-relaxed-rule')
+      ON CONFLICT DO NOTHING RETURNING name`;
+    if (!first) return;
+    for (const [chapter, old] of Object.entries(OLD_RULES)) {
+      const updated = await tx`UPDATE board_settings SET value = ${tx.json(RULE)}
+        WHERE chapter = ${chapter} AND key = 'rule' AND value = ${tx.json(old)} RETURNING id`;
+      if (!updated.length) {
+        const [row] = await tx`SELECT value FROM board_settings WHERE chapter = ${chapter} AND key = 'rule'`;
+        if (row && row.value !== RULE) console.log(`[board] ${chapter}: its rule was edited on the hub, so it keeps its own wording.`);
+      }
+    }
+  });
 }
 
 // San José State is a new chapter, set up like UC Davis below: open its

@@ -110,7 +110,7 @@ export async function POST(request: Request) {
       `,
     });
   } catch {
-    return bad(`The email didn't go through. Try again, or send it to ${config.contact} directly.`, 502);
+    return bad("That didn't go through. Try again in a minute.", 502);
   }
 
   await sql.begin(async (tx) => {
@@ -126,5 +126,6 @@ export async function POST(request: Request) {
     }
   });
 
-  return Response.json({ ok: true, files: attachment.length, to: to.map((p) => p.short) }, { status: 201 });
+  // No recipient names in the reply: the hub doesn't show who it goes to.
+  return Response.json({ ok: true, files: attachment.length }, { status: 201 });
 }

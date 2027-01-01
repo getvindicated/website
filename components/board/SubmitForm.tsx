@@ -3,7 +3,7 @@
 import { useRef, useState, type FormEvent } from "react";
 import { MAX_ATTACHMENT_BYTES, OTHER_TASK, TOO_BIG, hasLink, isEmail } from "@/lib/board/submit-rules";
 import { useBoard } from "./BoardApp";
-import { apiCall, listNames } from "./util";
+import { apiCall } from "./util";
 
 const short = (s: string) => (s.length > 90 ? `${s.slice(0, 88)}…` : s);
 
@@ -19,8 +19,6 @@ export function SubmitForm({ person, onPerson }: { person: string; onPerson: (p:
   const member = data.members.find((m) => m.firstName === person);
   // Reply-to is the email on file; without one, ask for it.
   const needsEmail = !!member && !isEmail(member.email);
-  const { base, tech, techTeams } = data.recipients;
-  const goesTo = listNames(member && techTeams.includes(member.team) ? [...base, ...tech] : base);
 
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -39,14 +37,10 @@ export function SubmitForm({ person, onPerson }: { person: string; onPerson: (p:
     form.set("assignment", value);
     setBusy(true);
     setStatus(null);
-    const { error, data: reply } = await apiCall("/api/board/submit", "POST", form);
+    const { error } = await apiCall("/api/board/submit", "POST", form);
     setBusy(false);
     if (error) return setStatus({ kind: "err", text: error });
-    const to = Array.isArray(reply?.to) ? listNames(reply.to as string[]) : goesTo;
-    setStatus({
-      kind: "ok",
-      text: `Sent to ${to}${files.length ? ` with ${files.length} file${files.length > 1 ? "s" : ""}` : ""}. It now shows under your name.`,
-    });
+    setStatus({ kind: "ok", text: "Got it, thanks! It's under your name now." });
     formRef.current?.reset();
     refresh();
   }
@@ -99,7 +93,6 @@ export function SubmitForm({ person, onPerson }: { person: string; onPerson: (p:
         {chapter.submit.filesLabel}
         <input id="f-files" name="files" type="file" multiple />
       </label>
-      {person && <p>This goes to {goesTo}.</p>}
       <button className="btn" type="submit" disabled={busy}>
         {busy ? "Sending…" : "Submit"}
       </button>
