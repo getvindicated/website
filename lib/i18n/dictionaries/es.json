@@ -461,6 +461,21 @@
         "position": "Líder de datos",
         "bio": "Jordan Acle estudia Ciencia de Datos en UC Berkeley y es líder de datos del grupo de VINdicated allí, con experiencia práctica en aprendizaje automático, análisis de datos e ingeniería de datos. Ahora hace prácticas de estrategia de producto en Innov8AI, donde ayuda con una plataforma de salud con inteligencia artificial centrada en la confianza. También apoya a la comunidad de UC Berkeley como consejero de Ciencia de Datos entre estudiantes y mentor de Hello World, ayudando a los nuevos estudiantes a sentirse seguros y a encontrar su lugar en el campus.",
         "major": "Ciencia de Datos"
+      },
+      "Ryan Lei": {
+        "position": "Presidente",
+        "bio": "¡Hola! Me llamo Ryan Lei y estoy en segundo año de Ciencias y Gestión Ambiental. Quiero sentar las bases para una carrera en planificación urbana y así hacer de nuestras ciudades lugares más habitables y accesibles para todos. ¡Siempre me encanta conocer gente nueva!",
+        "major": "Ciencias y Gestión Ambiental"
+      },
+      "Harsh Sheth": {
+        "position": "Vicepresidente de Ingeniería de Software",
+        "bio": "Ingeniero de software motivado, con experiencia práctica creando aplicaciones con inteligencia artificial, APIs REST y sistemas desplegados en la nube. Sé trabajar en equipos ágiles para reducir la latencia, mejorar la precisión y lanzar funciones confiables con Python, React, Azure OpenAI y AWS. Participo en la comunidad de ingeniería de UC Davis con proyectos aplicados de aprendizaje automático y mentoría a otros estudiantes. Me interesan mucho la arquitectura full-stack y la inteligencia artificial en producción.",
+        "major": "Ciencias de la Computación y Negocios"
+      },
+      "Naima Syed": {
+        "position": "Presidenta",
+        "bio": "Soy Naima, estoy en segundo año en San José State y estudio Relaciones Públicas. Soy la presidenta del grupo de SJSU.",
+        "major": "Relaciones Públicas"
       }
     }
   },
@@ -634,7 +649,7 @@
   "teamPage": {
     "hero": {
       "title": "Nos une la misma frustración.",
-      "body": "Conoce a los estudiantes, investigadores y creadores detrás de VINdicated en tres campus de la UC."
+      "body": "Conoce a los estudiantes, investigadores y creadores detrás de VINdicated en cinco campus de California."
     },
     "filterLabel": "Filtrar el equipo por campus",
     "filters": {
@@ -642,7 +657,9 @@
       "leadership": "Liderazgo",
       "ucla": "UCLA",
       "ucb": "UC Berkeley",
-      "ucsc": "UC Santa Cruz"
+      "ucsc": "UC Santa Cruz",
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "readMore": "Leer más",
     "showLess": "Ver menos",
@@ -1813,14 +1830,14 @@
           "name": "Grupo de UC Davis",
           "school": "Universidad de California, Davis",
           "focus": "Grupo nuevo, formando su primera mesa directiva.",
-          "leads": "Ryan Lei, presidente"
+          "leads": "Ryan Lei, presidente · Harsh Sheth, vicepresidente de ingeniería de software"
         },
         {
           "tag": "San José State",
           "name": "Grupo de San José State",
           "school": "Universidad Estatal de San José",
           "focus": "Grupo nuevo, formando su primera mesa directiva.",
-          "leads": ""
+          "leads": "Naima Syed, presidenta"
         }
       ]
     },

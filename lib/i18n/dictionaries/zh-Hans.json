@@ -461,6 +461,21 @@
         "position": "数据负责人",
         "bio": "Jordan Acle 在 UC Berkeley 读数据科学，是 VINdicated Berkeley 分会的数据负责人，有机器学习、数据分析和数据工程方面的实际经验。他现在在 Innov8AI 当产品策略实习生，参与一个以信任为核心的健康 AI 平台；他也在 UC Berkeley 当数据科学朋辈顾问和 Hello World 导师，帮新生建立信心，在校园里站稳脚跟。",
         "major": "数据科学"
+      },
+      "Ryan Lei": {
+        "position": "会长",
+        "bio": "你好！我叫 Ryan Lei，是环境科学与管理专业的大二学生。我想为将来从事城市规划打好基础，让我们的城市对每个人都更宜居、更方便。我一直很乐意认识新朋友！",
+        "major": "环境科学与管理"
+      },
+      "Harsh Sheth": {
+        "position": "软件工程副会长",
+        "bio": "充满干劲的软件工程师，有动手开发 AI 应用、REST API 和云端部署系统的实际经验。擅长在敏捷（Agile）团队中协作，用 Python、React、Azure OpenAI 和 AWS 降低延迟、提高准确率，并交付可靠的功能。通过应用机器学习项目和学生辅导，积极参与 UC Davis 的工程社区。对全栈架构和生产环境中的 AI 很感兴趣。",
+        "major": "计算机科学与商科"
+      },
+      "Naima Syed": {
+        "position": "会长",
+        "bio": "我是 Naima，在 San José State 读大二，专业是公共关系。我是 SJSU 分会的会长。",
+        "major": "公共关系"
       }
     }
   },
@@ -634,7 +649,7 @@
   "teamPage": {
     "hero": {
       "title": "我们都受够了同样的事。",
-      "body": "认识一下 VINdicated 在三个 UC 校区的学生、研究员和动手做事的人。"
+      "body": "认识一下 VINdicated 在加州五个校区的学生、研究员和动手做事的人。"
     },
     "filterLabel": "按校区筛选团队",
     "filters": {
@@ -642,7 +657,9 @@
       "leadership": "领导团队",
       "ucla": "UCLA",
       "ucb": "UC Berkeley",
-      "ucsc": "UC Santa Cruz"
+      "ucsc": "UC Santa Cruz",
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "readMore": "展开",
     "showLess": "收起",
@@ -1813,14 +1830,14 @@
           "name": "UC Davis 分会",
           "school": "加州大学戴维斯分校",
           "focus": "新分会，正在组建第一届理事会。",
-          "leads": "Ryan Lei，会长"
+          "leads": "Ryan Lei，会长 · Harsh Sheth，软件工程副会长"
         },
         {
           "tag": "San José State",
           "name": "San José State 分会",
           "school": "圣何塞州立大学",
           "focus": "新分会，正在组建第一届理事会。",
-          "leads": ""
+          "leads": "Naima Syed，会长"
         }
       ]
     },

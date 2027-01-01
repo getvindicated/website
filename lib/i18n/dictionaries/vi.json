@@ -461,6 +461,21 @@
         "position": "Trưởng nhóm dữ liệu",
         "bio": "Jordan Acle học ngành Khoa học Dữ liệu ở UC Berkeley và là Trưởng nhóm dữ liệu của nhóm VINdicated ở đó, có kinh nghiệm thực tế về học máy, phân tích dữ liệu và kỹ thuật dữ liệu. Hiện anh là thực tập sinh chiến lược sản phẩm ở Innov8AI, góp phần làm một nền tảng AI về sức khỏe lấy sự tin cậy làm trọng tâm. Anh cũng phục vụ cộng đồng UC Berkeley với vai trò cố vấn Khoa học Dữ liệu cho bạn học và người hướng dẫn trong chương trình Hello World, giúp sinh viên mới tự tin và làm quen với trường.",
         "major": "Khoa học Dữ liệu"
+      },
+      "Ryan Lei": {
+        "position": "Chủ tịch",
+        "bio": "Chào bạn! Mình là Ryan Lei, sinh viên năm hai ngành Khoa học và Quản lý Môi trường. Mình muốn đặt nền móng cho sự nghiệp quy hoạch đô thị để giúp các thành phố của chúng ta dễ sống và dễ tiếp cận hơn cho mọi người. Mình luôn muốn làm quen với những gương mặt mới!",
+        "major": "Khoa học và Quản lý Môi trường"
+      },
+      "Harsh Sheth": {
+        "position": "Phó chủ tịch Kỹ thuật phần mềm",
+        "bio": "Kỹ sư phần mềm đầy nhiệt huyết, có kinh nghiệm thực tế xây dựng ứng dụng dùng AI, REST API và hệ thống triển khai trên đám mây. Có kỹ năng làm việc trong các nhóm Agile để giảm độ trễ, tăng độ chính xác và phát hành tính năng ổn định bằng Python, React, Azure OpenAI và AWS. Tích cực tham gia cộng đồng kỹ thuật của UC Davis qua các dự án học máy ứng dụng và hướng dẫn sinh viên. Rất quan tâm đến kiến trúc full-stack và AI trong sản phẩm thực tế.",
+        "major": "Khoa học Máy tính và Kinh doanh"
+      },
+      "Naima Syed": {
+        "position": "Chủ tịch",
+        "bio": "Mình là Naima, sinh viên năm hai tại San José State, học ngành Quan hệ công chúng. Mình là chủ tịch nhóm SJSU.",
+        "major": "Quan hệ công chúng"
       }
     }
   },
@@ -634,7 +649,7 @@
   "teamPage": {
     "hero": {
       "title": "Cùng chung một nỗi bực mình.",
-      "body": "Gặp gỡ các sinh viên, nhà nghiên cứu và những người bắt tay làm ra VINdicated ở ba trường UC."
+      "body": "Gặp gỡ các sinh viên, nhà nghiên cứu và những người bắt tay làm ra VINdicated ở năm trường tại California."
     },
     "filterLabel": "Lọc đội ngũ theo trường",
     "filters": {
@@ -642,7 +657,9 @@
       "leadership": "Ban lãnh đạo",
       "ucla": "UCLA",
       "ucb": "UC Berkeley",
-      "ucsc": "UC Santa Cruz"
+      "ucsc": "UC Santa Cruz",
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "readMore": "Đọc thêm",
     "showLess": "Thu gọn",
@@ -1813,14 +1830,14 @@
           "name": "Nhóm UC Davis",
           "school": "Đại học California, Davis",
           "focus": "Nhóm mới, đang lập ban điều hành đầu tiên.",
-          "leads": "Ryan Lei, Chủ tịch"
+          "leads": "Ryan Lei, Chủ tịch · Harsh Sheth, Phó chủ tịch Kỹ thuật phần mềm"
         },
         {
           "tag": "San José State",
           "name": "Nhóm San José State",
           "school": "Đại học Bang San José",
           "focus": "Nhóm mới, đang lập ban điều hành đầu tiên.",
-          "leads": ""
+          "leads": "Naima Syed, Chủ tịch"
         }
       ]
     },

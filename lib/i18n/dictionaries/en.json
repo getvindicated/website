@@ -461,6 +461,21 @@
         "position": "Data Lead",
         "bio": "Jordan Acle is a Data Science student at UC Berkeley and the Data Lead for the VINdicated chapter there, bringing hands-on experience in machine learning, data analysis, and data engineering to the role. He currently works as a Product Strategy Intern at Innov8AI, contributing to a trust-centered health AI platform, and serves UC Berkeley's community as a Data Science Peer Advisor and Hello World Mentor, helping new students build confidence and find their footing on campus.",
         "major": "Data Science"
+      },
+      "Ryan Lei": {
+        "position": "President",
+        "bio": "Hi! My name is Ryan Lei, a second year Environmental Science & Management major. I am looking to lay the groundwork for a career in planning in order to make our cities a more livable and accessible place for everyone. I am always looking to meet new faces!",
+        "major": "Environmental Science & Management"
+      },
+      "Harsh Sheth": {
+        "position": "Vice President of Software Engineering",
+        "bio": "Driven software engineer with hands-on experience building AI-powered applications, REST APIs, and cloud-deployed systems. Skilled in working across Agile teams to reduce latency, improve accuracy, and ship reliable features using Python, React, Azure OpenAI, and AWS. Active in the UC Davis engineering community through applied machine learning projects and student mentorship. Strong interest in full-stack architecture and production AI.",
+        "major": "Computer Science & Business"
+      },
+      "Naima Syed": {
+        "position": "President",
+        "bio": "I'm Naima, 2nd year at San José State majoring in PR. President of the SJSU chapter.",
+        "major": "Public Relations"
       }
     }
   },
@@ -634,7 +649,7 @@
   "teamPage": {
     "hero": {
       "title": "Driven by the same frustration.",
-      "body": "Meet the students, researchers, and builders behind VINdicated across three UC campuses."
+      "body": "Meet the students, researchers, and builders behind VINdicated across five California campuses."
     },
     "filterLabel": "Filter team by campus",
     "filters": {
@@ -642,7 +657,9 @@
       "leadership": "Leadership",
       "ucla": "UCLA",
       "ucb": "UC Berkeley",
-      "ucsc": "UC Santa Cruz"
+      "ucsc": "UC Santa Cruz",
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "readMore": "Read more",
     "showLess": "Show less",
@@ -1813,14 +1830,14 @@
           "name": "UC Davis Chapter",
           "school": "University of California, Davis",
           "focus": "New chapter, building its first board.",
-          "leads": "Ryan Lei, President"
+          "leads": "Ryan Lei, President · Harsh Sheth, Vice President of Software Engineering"
         },
         {
           "tag": "San José State",
           "name": "San José State Chapter",
           "school": "San José State University",
           "focus": "New chapter, building its first board.",
-          "leads": ""
+          "leads": "Naima Syed, President"
         }
       ]
     },

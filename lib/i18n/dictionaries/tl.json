@@ -461,6 +461,21 @@
         "position": "Data Lead",
         "bio": "Si Jordan Acle ay estudyante ng Data Science sa UC Berkeley at ang Data Lead ng VINdicated chapter doon. May hands-on siyang karanasan sa machine learning, data analysis, at data engineering. Ngayon, Product Strategy Intern siya sa Innov8AI, kung saan tumutulong siya sa isang health AI platform na nakasentro sa tiwala. Naglilingkod din siya sa komunidad ng UC Berkeley bilang Data Science Peer Advisor at Hello World Mentor, at tinutulungan ang mga bagong estudyante na magkaroon ng tiwala sa sarili at makapag-adjust sa campus.",
         "major": "Data Science"
+      },
+      "Ryan Lei": {
+        "position": "President",
+        "bio": "Hi! Ako si Ryan Lei, second year na nag-aaral ng Environmental Science & Management. Gusto kong ihanda ang sarili ko para sa isang career sa urban planning, para maging mas maayos tirhan at mas madaling puntahan ng lahat ang ating mga lungsod. Lagi akong masaya na makakilala ng mga bagong mukha!",
+        "major": "Environmental Science & Management"
+      },
+      "Harsh Sheth": {
+        "position": "Vice President ng Software Engineering",
+        "bio": "Masipag na software engineer na may hands-on na karanasan sa paggawa ng mga app na pinapagana ng AI, mga REST API, at mga system na naka-deploy sa cloud. Sanay makipagtulungan sa mga Agile team para pabilisin ang system, pagandahin ang katumpakan, at maglabas ng maaasahang features gamit ang Python, React, Azure OpenAI, at AWS. Aktibo sa engineering community ng UC Davis sa pamamagitan ng mga machine learning project at pag-mentor sa kapwa estudyante. Interesado ako sa full-stack architecture at sa AI na ginagamit sa totoong produkto.",
+        "major": "Computer Science & Business"
+      },
+      "Naima Syed": {
+        "position": "President",
+        "bio": "Ako si Naima, second year sa San José State at nag-aaral ng PR. Ako ang President ng SJSU chapter.",
+        "major": "Public Relations"
       }
     }
   },
@@ -634,7 +649,7 @@
   "teamPage": {
     "hero": {
       "title": "Pare-pareho kaming nainis sa iisang problema.",
-      "body": "Kilalanin ang mga estudyante, researcher, at builder sa likod ng VINdicated sa tatlong UC campus."
+      "body": "Kilalanin ang mga estudyante, researcher, at builder sa likod ng VINdicated sa limang campus sa California."
     },
     "filterLabel": "I-filter ang team ayon sa campus",
     "filters": {
@@ -642,7 +657,9 @@
       "leadership": "Mga Leader",
       "ucla": "UCLA",
       "ucb": "UC Berkeley",
-      "ucsc": "UC Santa Cruz"
+      "ucsc": "UC Santa Cruz",
+      "ucdavis": "UC Davis",
+      "sjsu": "San José State"
     },
     "readMore": "Magbasa pa",
     "showLess": "Paikliin",
@@ -1813,14 +1830,14 @@
           "name": "UC Davis Chapter",
           "school": "University of California, Davis",
           "focus": "Bagong chapter, binubuo pa ang una nitong board.",
-          "leads": "Ryan Lei, President"
+          "leads": "Ryan Lei, President · Harsh Sheth, Vice President ng Software Engineering"
         },
         {
           "tag": "San José State",
           "name": "San José State Chapter",
           "school": "San José State University",
           "focus": "Bagong chapter, binubuo pa ang una nitong board.",
-          "leads": ""
+          "leads": "Naima Syed, President"
         }
       ]
     },
